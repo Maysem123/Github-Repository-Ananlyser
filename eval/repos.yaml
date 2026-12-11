@@ -1,0 +1,70 @@
+repos:
+  - name: "Spoon-Knife"
+    url: "https://github.com/octocat/Spoon-Knife"
+    category: "tiny"
+    expected_language: "HTML"
+    expected_entry_points: ["index.html"]
+    expected_frameworks: []
+    questions:
+      - question: "What is this repository used for?"
+        expected_fact: "fork"
+      - question: "What files exist in the root?"
+        expected_fact: "README.md"
+      - question: "What style file is referenced?"
+        expected_fact: "styles.css"
+
+  - name: "click"
+    url: "https://github.com/pallets/click"
+    category: "medium-python"
+    expected_language: "Python"
+    expected_entry_points: ["examples/complex/complex/cli.py"]
+    expected_frameworks: []
+    questions:
+      - question: "What is Click?"
+        expected_fact: "command line"
+      - question: "Where is the core module located?"
+        expected_fact: "click/core.py"
+      - question: "Where is formatting handled?"
+        expected_fact: "formatting.py"
+
+  - name: "express"
+    url: "https://github.com/expressjs/express"
+    category: "javascript"
+    expected_language: "JavaScript"
+    expected_entry_points: ["index.js"]
+    expected_frameworks: []
+    questions:
+      - question: "What is Express?"
+        expected_fact: "web"
+      - question: "What is the primary export in index.js?"
+        expected_fact: "express"
+      - question: "Where are application methods defined?"
+        expected_fact: "application.js"
+
+  - name: "Hello-World"
+    url: "https://github.com/octocat/Hello-World"
+    category: "minimal"
+    expected_language: "Other"
+    expected_entry_points: []
+    expected_frameworks: []
+    questions:
+      - question: "What is in the README?"
+        expected_fact: "Hello World"
+      - question: "What is the primary purpose of this repo?"
+        expected_fact: "contributions"
+      - question: "Does this repo contain source code?"
+        expected_fact: "README"
+
+  - name: "sample-repo"
+    url: "https://github.com/octocat/boysenberry-repo-1"
+    category: "messy"
+    expected_language: "Other"
+    expected_entry_points: []
+    expected_frameworks: []
+    questions:
+      - question: "What files exist here?"
+        expected_fact: "README"
+      - question: "What is this repo?"
+        expected_fact: "boysenberry"
+      - question: "Is there a license?"
+        expected_fact: "not found"

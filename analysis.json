@@ -1,0 +1,1811 @@
+{
+  "repo": {
+    "url": "https://github.com/pallets/click",
+    "owner": "pallets",
+    "name": "click",
+    "commit_sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "analyzed_at": "2026-11-22T21:10:29.586526+00:00"
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "files": 86,
+      "loc": 24918,
+      "percent": 74.54
+    },
+    {
+      "name": "Markdown",
+      "files": 40,
+      "loc": 6668,
+      "percent": 19.95
+    },
+    {
+      "name": "Other",
+      "files": 16,
+      "loc": 1426,
+      "percent": 4.27
+    },
+    {
+      "name": "TOML",
+      "files": 11,
+      "loc": 355,
+      "percent": 1.06
+    },
+    {
+      "name": "YAML",
+      "files": 2,
+      "loc": 40,
+      "percent": 0.12
+    },
+    {
+      "name": "Plain Text",
+      "files": 1,
+      "loc": 23,
+      "percent": 0.07
+    }
+  ],
+  "architecture": {
+    "tree": {
+      "name": "repo_clone_1yh4wxrp",
+      "type": "dir",
+      "path": "",
+      "children": [
+        {
+          "name": ".editorconfig",
+          "type": "file",
+          "path": ".editorconfig",
+          "children": []
+        },
+        {
+          "name": ".gitignore",
+          "type": "file",
+          "path": ".gitignore",
+          "children": []
+        },
+        {
+          "name": ".pre-commit-config.yaml",
+          "type": "file",
+          "path": ".pre-commit-config.yaml",
+          "children": []
+        },
+        {
+          "name": ".readthedocs.yaml",
+          "type": "file",
+          "path": ".readthedocs.yaml",
+          "children": []
+        },
+        {
+          "name": "CHANGES.md",
+          "type": "file",
+          "path": "CHANGES.md",
+          "children": []
+        },
+        {
+          "name": "LICENSE.txt",
+          "type": "file",
+          "path": "LICENSE.txt",
+          "children": []
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "path": "README.md",
+          "children": []
+        },
+        {
+          "name": "docs",
+          "type": "dir",
+          "path": "docs",
+          "children": [
+            {
+              "name": "advanced.md",
+              "type": "file",
+              "path": "docs/advanced.md",
+              "children": []
+            },
+            {
+              "name": "api.md",
+              "type": "file",
+              "path": "docs/api.md",
+              "children": []
+            },
+            {
+              "name": "arguments.md",
+              "type": "file",
+              "path": "docs/arguments.md",
+              "children": []
+            },
+            {
+              "name": "changes.md",
+              "type": "file",
+              "path": "docs/changes.md",
+              "children": []
+            },
+            {
+              "name": "click-concepts.md",
+              "type": "file",
+              "path": "docs/click-concepts.md",
+              "children": []
+            },
+            {
+              "name": "command-line-reference.md",
+              "type": "file",
+              "path": "docs/command-line-reference.md",
+              "children": []
+            },
+            {
+              "name": "commands-and-groups.md",
+              "type": "file",
+              "path": "docs/commands-and-groups.md",
+              "children": []
+            },
+            {
+              "name": "commands.md",
+              "type": "file",
+              "path": "docs/commands.md",
+              "children": []
+            },
+            {
+              "name": "complex.md",
+              "type": "file",
+              "path": "docs/complex.md",
+              "children": []
+            },
+            {
+              "name": "conf.py",
+              "type": "file",
+              "path": "docs/conf.py",
+              "children": []
+            },
+            {
+              "name": "contrib.md",
+              "type": "file",
+              "path": "docs/contrib.md",
+              "children": []
+            },
+            {
+              "name": "contributing.md",
+              "type": "file",
+              "path": "docs/contributing.md",
+              "children": []
+            },
+            {
+              "name": "design-opinions.md",
+              "type": "file",
+              "path": "docs/design-opinions.md",
+              "children": []
+            },
+            {
+              "name": "documentation.md",
+              "type": "file",
+              "path": "docs/documentation.md",
+              "children": []
+            },
+            {
+              "name": "entry-points.md",
+              "type": "file",
+              "path": "docs/entry-points.md",
+              "children": []
+            },
+            {
+              "name": "exceptions.md",
+              "type": "file",
+              "path": "docs/exceptions.md",
+              "children": []
+            },
+            {
+              "name": "extending-click.md",
+              "type": "file",
+              "path": "docs/extending-click.md",
+              "children": []
+            },
+            {
+              "name": "faqs.md",
+              "type": "file",
+              "path": "docs/faqs.md",
+              "children": []
+            },
+            {
+              "name": "handling-files.md",
+              "type": "file",
+              "path": "docs/handling-files.md",
+              "children": []
+            },
+            {
+              "name": "index.md",
+              "type": "file",
+              "path": "docs/index.md",
+              "children": []
+            },
+            {
+              "name": "license.md",
+              "type": "file",
+              "path": "docs/license.md",
+              "children": []
+            },
+            {
+              "name": "option-decorators.md",
+              "type": "file",
+              "path": "docs/option-decorators.md",
+              "children": []
+            },
+            {
+              "name": "options.md",
+              "type": "file",
+              "path": "docs/options.md",
+              "children": []
+            },
+            {
+              "name": "parameter-types.md",
+              "type": "file",
+              "path": "docs/parameter-types.md",
+              "children": []
+            },
+            {
+              "name": "parameters.md",
+              "type": "file",
+              "path": "docs/parameters.md",
+              "children": []
+            },
+            {
+              "name": "prompts.md",
+              "type": "file",
+              "path": "docs/prompts.md",
+              "children": []
+            },
+            {
+              "name": "quickstart.md",
+              "type": "file",
+              "path": "docs/quickstart.md",
+              "children": []
+            },
+            {
+              "name": "setuptools.md",
+              "type": "file",
+              "path": "docs/setuptools.md",
+              "children": []
+            },
+            {
+              "name": "shell-completion.md",
+              "type": "file",
+              "path": "docs/shell-completion.md",
+              "children": []
+            },
+            {
+              "name": "standalone-apps-briefcase.md",
+              "type": "file",
+              "path": "docs/standalone-apps-briefcase.md",
+              "children": []
+            },
+            {
+              "name": "standalone-apps-nuitka.md",
+              "type": "file",
+              "path": "docs/standalone-apps-nuitka.md",
+              "children": []
+            },
+            {
+              "name": "support-multiple-versions.md",
+              "type": "file",
+              "path": "docs/support-multiple-versions.md",
+              "children": []
+            },
+            {
+              "name": "testing.md",
+              "type": "file",
+              "path": "docs/testing.md",
+              "children": []
+            },
+            {
+              "name": "unicode-support.md",
+              "type": "file",
+              "path": "docs/unicode-support.md",
+              "children": []
+            },
+            {
+              "name": "upgrade-guides.md",
+              "type": "file",
+              "path": "docs/upgrade-guides.md",
+              "children": []
+            },
+            {
+              "name": "utils.md",
+              "type": "file",
+              "path": "docs/utils.md",
+              "children": []
+            },
+            {
+              "name": "virtualenv.md",
+              "type": "file",
+              "path": "docs/virtualenv.md",
+              "children": []
+            },
+            {
+              "name": "why.md",
+              "type": "file",
+              "path": "docs/why.md",
+              "children": []
+            },
+            {
+              "name": "wincmd.md",
+              "type": "file",
+              "path": "docs/wincmd.md",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "examples",
+          "type": "dir",
+          "path": "examples",
+          "children": [
+            {
+              "name": "README",
+              "type": "file",
+              "path": "examples/README",
+              "children": []
+            },
+            {
+              "name": "aliases",
+              "type": "dir",
+              "path": "examples/aliases",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/aliases/README",
+                  "children": []
+                },
+                {
+                  "name": "aliases.ini",
+                  "type": "file",
+                  "path": "examples/aliases/aliases.ini",
+                  "children": []
+                },
+                {
+                  "name": "aliases.py",
+                  "type": "file",
+                  "path": "examples/aliases/aliases.py",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/aliases/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "colors",
+              "type": "dir",
+              "path": "examples/colors",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/colors/README",
+                  "children": []
+                },
+                {
+                  "name": "colors.py",
+                  "type": "file",
+                  "path": "examples/colors/colors.py",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/colors/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "completion",
+              "type": "dir",
+              "path": "examples/completion",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/completion/README",
+                  "children": []
+                },
+                {
+                  "name": "completion.py",
+                  "type": "file",
+                  "path": "examples/completion/completion.py",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/completion/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "complex",
+              "type": "dir",
+              "path": "examples/complex",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/complex/README",
+                  "children": []
+                },
+                {
+                  "name": "complex",
+                  "type": "dir",
+                  "path": "examples/complex/complex",
+                  "children": [
+                    {
+                      "name": "cli.py",
+                      "type": "file",
+                      "path": "examples/complex/complex/cli.py",
+                      "children": []
+                    },
+                    {
+                      "name": "commands",
+                      "type": "dir",
+                      "path": "examples/complex/complex/commands",
+                      "children": [
+                        {
+                          "name": "cmd_init.py",
+                          "type": "file",
+                          "path": "examples/complex/complex/commands/cmd_init.py",
+                          "children": []
+                        },
+                        {
+                          "name": "cmd_status.py",
+                          "type": "file",
+                          "path": "examples/complex/complex/commands/cmd_status.py",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/complex/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "imagepipe",
+              "type": "dir",
+              "path": "examples/imagepipe",
+              "children": [
+                {
+                  "name": ".gitignore",
+                  "type": "file",
+                  "path": "examples/imagepipe/.gitignore",
+                  "children": []
+                },
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/imagepipe/README",
+                  "children": []
+                },
+                {
+                  "name": "imagepipe.py",
+                  "type": "file",
+                  "path": "examples/imagepipe/imagepipe.py",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/imagepipe/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "inout",
+              "type": "dir",
+              "path": "examples/inout",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/inout/README",
+                  "children": []
+                },
+                {
+                  "name": "inout.py",
+                  "type": "file",
+                  "path": "examples/inout/inout.py",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/inout/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "naval",
+              "type": "dir",
+              "path": "examples/naval",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/naval/README",
+                  "children": []
+                },
+                {
+                  "name": "naval.py",
+                  "type": "file",
+                  "path": "examples/naval/naval.py",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/naval/pyproject.toml",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "repo",
+              "type": "dir",
+              "path": "examples/repo",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/repo/README",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/repo/pyproject.toml",
+                  "children": []
+                },
+                {
+                  "name": "repo.py",
+                  "type": "file",
+                  "path": "examples/repo/repo.py",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "termui",
+              "type": "dir",
+              "path": "examples/termui",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/termui/README",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/termui/pyproject.toml",
+                  "children": []
+                },
+                {
+                  "name": "termui.py",
+                  "type": "file",
+                  "path": "examples/termui/termui.py",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "validation",
+              "type": "dir",
+              "path": "examples/validation",
+              "children": [
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "examples/validation/README",
+                  "children": []
+                },
+                {
+                  "name": "pyproject.toml",
+                  "type": "file",
+                  "path": "examples/validation/pyproject.toml",
+                  "children": []
+                },
+                {
+                  "name": "validation.py",
+                  "type": "file",
+                  "path": "examples/validation/validation.py",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pyproject.toml",
+          "type": "file",
+          "path": "pyproject.toml",
+          "children": []
+        },
+        {
+          "name": "src",
+          "type": "dir",
+          "path": "src",
+          "children": [
+            {
+              "name": "click",
+              "type": "dir",
+              "path": "src/click",
+              "children": [
+                {
+                  "name": "__init__.py",
+                  "type": "file",
+                  "path": "src/click/__init__.py",
+                  "children": []
+                },
+                {
+                  "name": "_compat.py",
+                  "type": "file",
+                  "path": "src/click/_compat.py",
+                  "children": []
+                },
+                {
+                  "name": "_termui_impl.py",
+                  "type": "file",
+                  "path": "src/click/_termui_impl.py",
+                  "children": []
+                },
+                {
+                  "name": "_textwrap.py",
+                  "type": "file",
+                  "path": "src/click/_textwrap.py",
+                  "children": []
+                },
+                {
+                  "name": "_utils.py",
+                  "type": "file",
+                  "path": "src/click/_utils.py",
+                  "children": []
+                },
+                {
+                  "name": "_winconsole.py",
+                  "type": "file",
+                  "path": "src/click/_winconsole.py",
+                  "children": []
+                },
+                {
+                  "name": "core.py",
+                  "type": "file",
+                  "path": "src/click/core.py",
+                  "children": []
+                },
+                {
+                  "name": "decorators.py",
+                  "type": "file",
+                  "path": "src/click/decorators.py",
+                  "children": []
+                },
+                {
+                  "name": "exceptions.py",
+                  "type": "file",
+                  "path": "src/click/exceptions.py",
+                  "children": []
+                },
+                {
+                  "name": "formatting.py",
+                  "type": "file",
+                  "path": "src/click/formatting.py",
+                  "children": []
+                },
+                {
+                  "name": "globals.py",
+                  "type": "file",
+                  "path": "src/click/globals.py",
+                  "children": []
+                },
+                {
+                  "name": "parser.py",
+                  "type": "file",
+                  "path": "src/click/parser.py",
+                  "children": []
+                },
+                {
+                  "name": "shell_completion.py",
+                  "type": "file",
+                  "path": "src/click/shell_completion.py",
+                  "children": []
+                },
+                {
+                  "name": "termui.py",
+                  "type": "file",
+                  "path": "src/click/termui.py",
+                  "children": []
+                },
+                {
+                  "name": "testing.py",
+                  "type": "file",
+                  "path": "src/click/testing.py",
+                  "children": []
+                },
+                {
+                  "name": "types.py",
+                  "type": "file",
+                  "path": "src/click/types.py",
+                  "children": []
+                },
+                {
+                  "name": "utils.py",
+                  "type": "file",
+                  "path": "src/click/utils.py",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tests",
+          "type": "dir",
+          "path": "tests",
+          "children": [
+            {
+              "name": "conftest.py",
+              "type": "file",
+              "path": "tests/conftest.py",
+              "children": []
+            },
+            {
+              "name": "test_abort_interrupt.py",
+              "type": "file",
+              "path": "tests/test_abort_interrupt.py",
+              "children": []
+            },
+            {
+              "name": "test_arguments.py",
+              "type": "file",
+              "path": "tests/test_arguments.py",
+              "children": []
+            },
+            {
+              "name": "test_basic.py",
+              "type": "file",
+              "path": "tests/test_basic.py",
+              "children": []
+            },
+            {
+              "name": "test_chain.py",
+              "type": "file",
+              "path": "tests/test_chain.py",
+              "children": []
+            },
+            {
+              "name": "test_command_decorators.py",
+              "type": "file",
+              "path": "tests/test_command_decorators.py",
+              "children": []
+            },
+            {
+              "name": "test_commands.py",
+              "type": "file",
+              "path": "tests/test_commands.py",
+              "children": []
+            },
+            {
+              "name": "test_compat.py",
+              "type": "file",
+              "path": "tests/test_compat.py",
+              "children": []
+            },
+            {
+              "name": "test_context.py",
+              "type": "file",
+              "path": "tests/test_context.py",
+              "children": []
+            },
+            {
+              "name": "test_custom_classes.py",
+              "type": "file",
+              "path": "tests/test_custom_classes.py",
+              "children": []
+            },
+            {
+              "name": "test_defaults.py",
+              "type": "file",
+              "path": "tests/test_defaults.py",
+              "children": []
+            },
+            {
+              "name": "test_deprecations.py",
+              "type": "file",
+              "path": "tests/test_deprecations.py",
+              "children": []
+            },
+            {
+              "name": "test_exceptions",
+              "type": "dir",
+              "path": "tests/test_exceptions",
+              "children": [
+                {
+                  "name": "test_FileError.py",
+                  "type": "file",
+                  "path": "tests/test_exceptions/test_FileError.py",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "test_formatting.py",
+              "type": "file",
+              "path": "tests/test_formatting.py",
+              "children": []
+            },
+            {
+              "name": "test_imports.py",
+              "type": "file",
+              "path": "tests/test_imports.py",
+              "children": []
+            },
+            {
+              "name": "test_info_dict.py",
+              "type": "file",
+              "path": "tests/test_info_dict.py",
+              "children": []
+            },
+            {
+              "name": "test_normalization.py",
+              "type": "file",
+              "path": "tests/test_normalization.py",
+              "children": []
+            },
+            {
+              "name": "test_options.py",
+              "type": "file",
+              "path": "tests/test_options.py",
+              "children": []
+            },
+            {
+              "name": "test_parser.py",
+              "type": "file",
+              "path": "tests/test_parser.py",
+              "children": []
+            },
+            {
+              "name": "test_shell_completion.py",
+              "type": "file",
+              "path": "tests/test_shell_completion.py",
+              "children": []
+            },
+            {
+              "name": "test_stream_lifecycle.py",
+              "type": "file",
+              "path": "tests/test_stream_lifecycle.py",
+              "children": []
+            },
+            {
+              "name": "test_termui.py",
+              "type": "file",
+              "path": "tests/test_termui.py",
+              "children": []
+            },
+            {
+              "name": "test_testing.py",
+              "type": "file",
+              "path": "tests/test_testing.py",
+              "children": []
+            },
+            {
+              "name": "test_types",
+              "type": "dir",
+              "path": "tests/test_types",
+              "children": [
+                {
+                  "name": "test_Choice.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_Choice.py",
+                  "children": []
+                },
+                {
+                  "name": "test_File.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_File.py",
+                  "children": []
+                },
+                {
+                  "name": "test_FloatRange.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_FloatRange.py",
+                  "children": []
+                },
+                {
+                  "name": "test_FuncParamType.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_FuncParamType.py",
+                  "children": []
+                },
+                {
+                  "name": "test_IntRange.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_IntRange.py",
+                  "children": []
+                },
+                {
+                  "name": "test_ParamType.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_ParamType.py",
+                  "children": []
+                },
+                {
+                  "name": "test_Path.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_Path.py",
+                  "children": []
+                },
+                {
+                  "name": "test_convert_type.py",
+                  "type": "file",
+                  "path": "tests/test_types/test_convert_type.py",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "test_utils",
+              "type": "dir",
+              "path": "tests/test_utils",
+              "children": [
+                {
+                  "name": "test_KeepOpenFile.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_KeepOpenFile.py",
+                  "children": []
+                },
+                {
+                  "name": "test_LazyFile.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_LazyFile.py",
+                  "children": []
+                },
+                {
+                  "name": "test__detect_program_name.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test__detect_program_name.py",
+                  "children": []
+                },
+                {
+                  "name": "test__expand_args.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test__expand_args.py",
+                  "children": []
+                },
+                {
+                  "name": "test_confirm.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_confirm.py",
+                  "children": []
+                },
+                {
+                  "name": "test_echo.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_echo.py",
+                  "children": []
+                },
+                {
+                  "name": "test_echo_via_pager.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_echo_via_pager.py",
+                  "children": []
+                },
+                {
+                  "name": "test_format_filename.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_format_filename.py",
+                  "children": []
+                },
+                {
+                  "name": "test_make_default_short_help.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_make_default_short_help.py",
+                  "children": []
+                },
+                {
+                  "name": "test_open_file.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_open_file.py",
+                  "children": []
+                },
+                {
+                  "name": "test_prompt.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_prompt.py",
+                  "children": []
+                },
+                {
+                  "name": "test_sentinel.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_sentinel.py",
+                  "children": []
+                },
+                {
+                  "name": "test_style.py",
+                  "type": "file",
+                  "path": "tests/test_utils/test_style.py",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "typing",
+              "type": "dir",
+              "path": "tests/typing",
+              "children": [
+                {
+                  "name": "typing_aliased_group.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_aliased_group.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_confirmation_option.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_confirmation_option.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_edit.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_edit.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_group_kw_options.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_group_kw_options.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_help_option.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_help_option.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_options.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_options.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_password_option.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_password_option.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_path.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_path.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_progressbar.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_progressbar.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_prompt.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_prompt.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_simple_example.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_simple_example.py",
+                  "children": []
+                },
+                {
+                  "name": "typing_version_option.py",
+                  "type": "file",
+                  "path": "tests/typing/typing_version_option.py",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "uv.lock",
+          "type": "file",
+          "path": "uv.lock",
+          "children": []
+        }
+      ]
+    },
+    "entry_points": [
+      "examples/complex/complex/cli.py"
+    ],
+    "import_graph": {
+      "nodes": [
+        {
+          "id": "examples/complex/complex/cli.py",
+          "path": "examples/complex/complex/cli.py",
+          "language": "Python",
+          "in_degree": 0
+        },
+        {
+          "id": "src/click/__init__.py",
+          "path": "src/click/__init__.py",
+          "language": "Python",
+          "in_degree": 3
+        },
+        {
+          "id": "src/click/_compat.py",
+          "path": "src/click/_compat.py",
+          "language": "Python",
+          "in_degree": 9
+        },
+        {
+          "id": "src/click/_termui_impl.py",
+          "path": "src/click/_termui_impl.py",
+          "language": "Python",
+          "in_degree": 0
+        },
+        {
+          "id": "src/click/_textwrap.py",
+          "path": "src/click/_textwrap.py",
+          "language": "Python",
+          "in_degree": 0
+        },
+        {
+          "id": "src/click/_utils.py",
+          "path": "src/click/_utils.py",
+          "language": "Python",
+          "in_degree": 2
+        },
+        {
+          "id": "src/click/_winconsole.py",
+          "path": "src/click/_winconsole.py",
+          "language": "Python",
+          "in_degree": 0
+        },
+        {
+          "id": "src/click/core.py",
+          "path": "src/click/core.py",
+          "language": "Python",
+          "in_degree": 3
+        },
+        {
+          "id": "src/click/decorators.py",
+          "path": "src/click/decorators.py",
+          "language": "Python",
+          "in_degree": 1
+        },
+        {
+          "id": "src/click/exceptions.py",
+          "path": "src/click/exceptions.py",
+          "language": "Python",
+          "in_degree": 6
+        },
+        {
+          "id": "src/click/formatting.py",
+          "path": "src/click/formatting.py",
+          "language": "Python",
+          "in_degree": 2
+        },
+        {
+          "id": "src/click/globals.py",
+          "path": "src/click/globals.py",
+          "language": "Python",
+          "in_degree": 6
+        },
+        {
+          "id": "src/click/parser.py",
+          "path": "src/click/parser.py",
+          "language": "Python",
+          "in_degree": 2
+        },
+        {
+          "id": "src/click/shell_completion.py",
+          "path": "src/click/shell_completion.py",
+          "language": "Python",
+          "in_degree": 0
+        },
+        {
+          "id": "src/click/termui.py",
+          "path": "src/click/termui.py",
+          "language": "Python",
+          "in_degree": 2
+        },
+        {
+          "id": "src/click/testing.py",
+          "path": "src/click/testing.py",
+          "language": "Python",
+          "in_degree": 0
+        },
+        {
+          "id": "src/click/types.py",
+          "path": "src/click/types.py",
+          "language": "Python",
+          "in_degree": 2
+        },
+        {
+          "id": "src/click/utils.py",
+          "path": "src/click/utils.py",
+          "language": "Python",
+          "in_degree": 8
+        }
+      ],
+      "edges": [
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/__init__.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/_utils.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/exceptions.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/formatting.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/globals.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/parser.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/termui.py"
+        },
+        {
+          "source": "src/click/core.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/decorators.py",
+          "target": "src/click/core.py"
+        },
+        {
+          "source": "src/click/decorators.py",
+          "target": "src/click/globals.py"
+        },
+        {
+          "source": "src/click/decorators.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/exceptions.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/exceptions.py",
+          "target": "src/click/globals.py"
+        },
+        {
+          "source": "src/click/exceptions.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/formatting.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/formatting.py",
+          "target": "src/click/parser.py"
+        },
+        {
+          "source": "src/click/parser.py",
+          "target": "src/click/_utils.py"
+        },
+        {
+          "source": "src/click/parser.py",
+          "target": "src/click/exceptions.py"
+        },
+        {
+          "source": "src/click/shell_completion.py",
+          "target": "src/click/core.py"
+        },
+        {
+          "source": "src/click/shell_completion.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/termui.py",
+          "target": "src/click/__init__.py"
+        },
+        {
+          "source": "src/click/termui.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/termui.py",
+          "target": "src/click/exceptions.py"
+        },
+        {
+          "source": "src/click/termui.py",
+          "target": "src/click/globals.py"
+        },
+        {
+          "source": "src/click/termui.py",
+          "target": "src/click/types.py"
+        },
+        {
+          "source": "src/click/termui.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/testing.py",
+          "target": "src/click/__init__.py"
+        },
+        {
+          "source": "src/click/testing.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/types.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/types.py",
+          "target": "src/click/exceptions.py"
+        },
+        {
+          "source": "src/click/types.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/utils.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/utils.py",
+          "target": "src/click/globals.py"
+        },
+        {
+          "source": "src/click/_termui_impl.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/_termui_impl.py",
+          "target": "src/click/exceptions.py"
+        },
+        {
+          "source": "src/click/_termui_impl.py",
+          "target": "src/click/utils.py"
+        },
+        {
+          "source": "src/click/_textwrap.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/_winconsole.py",
+          "target": "src/click/_compat.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/core.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/decorators.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/exceptions.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/formatting.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/globals.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/termui.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/types.py"
+        },
+        {
+          "source": "src/click/__init__.py",
+          "target": "src/click/utils.py"
+        }
+      ]
+    },
+    "mermaid": "flowchart LR\n    examples_complex_complex_cli_py([\"cli.py\"])\n    src_click___init___py[\"__init__.py\"]\n    src_click__compat_py[\"_compat.py\"]\n    src_click__termui_impl_py[\"_termui_impl.py\"]\n    src_click__textwrap_py[\"_textwrap.py\"]\n    src_click__utils_py[\"_utils.py\"]\n    src_click__winconsole_py[\"_winconsole.py\"]\n    src_click_core_py[\"core.py\"]\n    src_click_decorators_py[\"decorators.py\"]\n    src_click_exceptions_py[\"exceptions.py\"]\n    src_click_formatting_py[\"formatting.py\"]\n    src_click_globals_py[\"globals.py\"]\n    src_click_parser_py[\"parser.py\"]\n    src_click_shell_completion_py[\"shell_completion.py\"]\n    src_click_termui_py[\"termui.py\"]\n    src_click_testing_py[\"testing.py\"]\n    src_click_types_py[\"types.py\"]\n    src_click_utils_py[\"utils.py\"]\n    src_click_core_py --> src_click___init___py\n    src_click_core_py --> src_click__utils_py\n    src_click_core_py --> src_click_exceptions_py\n    src_click_core_py --> src_click_formatting_py\n    src_click_core_py --> src_click_globals_py\n    src_click_core_py --> src_click_parser_py\n    src_click_core_py --> src_click_termui_py\n    src_click_core_py --> src_click_utils_py\n    src_click_decorators_py --> src_click_core_py\n    src_click_decorators_py --> src_click_globals_py\n    src_click_decorators_py --> src_click_utils_py\n    src_click_exceptions_py --> src_click__compat_py\n    src_click_exceptions_py --> src_click_globals_py\n    src_click_exceptions_py --> src_click_utils_py\n    src_click_formatting_py --> src_click__compat_py\n    src_click_formatting_py --> src_click_parser_py\n    src_click_parser_py --> src_click__utils_py\n    src_click_parser_py --> src_click_exceptions_py\n    src_click_shell_completion_py --> src_click_core_py\n    src_click_shell_completion_py --> src_click_utils_py\n    src_click_termui_py --> src_click___init___py\n    src_click_termui_py --> src_click__compat_py\n    src_click_termui_py --> src_click_exceptions_py\n    src_click_termui_py --> src_click_globals_py\n    src_click_termui_py --> src_click_types_py\n    src_click_termui_py --> src_click_utils_py\n    src_click_testing_py --> src_click___init___py\n    src_click_testing_py --> src_click__compat_py\n    src_click_types_py --> src_click__compat_py\n    src_click_types_py --> src_click_exceptions_py\n    src_click_types_py --> src_click_utils_py\n    src_click_utils_py --> src_click__compat_py\n    src_click_utils_py --> src_click_globals_py\n    src_click__termui_impl_py --> src_click__compat_py\n    src_click__termui_impl_py --> src_click_exceptions_py\n    src_click__termui_impl_py --> src_click_utils_py\n    src_click__textwrap_py --> src_click__compat_py\n    src_click__winconsole_py --> src_click__compat_py\n    src_click___init___py --> src_click_core_py\n    src_click___init___py --> src_click_decorators_py\n    src_click___init___py --> src_click_exceptions_py\n    src_click___init___py --> src_click_formatting_py\n    src_click___init___py --> src_click_globals_py\n    src_click___init___py --> src_click_termui_py\n    src_click___init___py --> src_click_types_py\n    src_click___init___py --> src_click_utils_py\n    style examples_complex_complex_cli_py fill:#f9a825,stroke:#f57f17"
+  },
+  "stack": {
+    "frameworks": [],
+    "package_managers": [
+      "pip"
+    ],
+    "dependencies": [
+      {
+        "name": "click",
+        "version": ">=8.1",
+        "ecosystem": "python",
+        "source_file": "examples/aliases/pyproject.toml"
+      },
+      {
+        "name": "pillow",
+        "version": "",
+        "ecosystem": "python",
+        "source_file": "examples/imagepipe/pyproject.toml"
+      }
+    ]
+  },
+  "summary": {
+    "purpose": "",
+    "tech_stack_overview": "",
+    "folder_explanations": [],
+    "key_files": []
+  },
+  "setup_guide": {
+    "prerequisites": [],
+    "steps": [],
+    "run_commands": [],
+    "source_files": []
+  },
+  "issues": [
+    {
+      "id": "ruff-src/click/_compat.py:77-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/_compat.py",
+      "line": 77,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_compat.py:170-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/_compat.py",
+      "line": 170,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_compat.py:568-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/_compat.py",
+      "line": 568,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_termui_impl.py:539-SIM102",
+      "tool": "ruff",
+      "rule_id": "SIM102",
+      "severity": "high",
+      "file": "src/click/_termui_impl.py",
+      "line": 539,
+      "message": "Use a single `if` statement instead of nested `if` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_termui_impl.py:651-SIM115",
+      "tool": "ruff",
+      "rule_id": "SIM115",
+      "severity": "high",
+      "file": "src/click/_termui_impl.py",
+      "line": 651,
+      "message": "Use a context manager for opening files",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_termui_impl.py:815-SIM115",
+      "tool": "ruff",
+      "rule_id": "SIM115",
+      "severity": "high",
+      "file": "src/click/_termui_impl.py",
+      "line": 815,
+      "message": "Use a context manager for opening files",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_termui_impl.py:941-SIM115",
+      "tool": "ruff",
+      "rule_id": "SIM115",
+      "severity": "high",
+      "file": "src/click/_termui_impl.py",
+      "line": 941,
+      "message": "Use a context manager for opening files",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/_winconsole.py:204-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/_winconsole.py",
+      "line": 204,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/core.py:2785-SIM103",
+      "tool": "ruff",
+      "rule_id": "SIM103",
+      "severity": "high",
+      "file": "src/click/core.py",
+      "line": 2785,
+      "message": "Return the condition directly",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/testing.py:126-SIM115",
+      "tool": "ruff",
+      "rule_id": "SIM115",
+      "severity": "high",
+      "file": "src/click/testing.py",
+      "line": 126,
+      "message": "Use a context manager for opening files",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/testing.py:600-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/testing.py",
+      "line": 600,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/testing.py:610-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/testing.py",
+      "line": 610,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-src/click/utils.py:41-S110",
+      "tool": "ruff",
+      "rule_id": "S110",
+      "severity": "high",
+      "file": "src/click/utils.py",
+      "line": 41,
+      "message": "`try`-`except`-`pass` detected, consider logging the exception",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_context.py:582-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_context.py",
+      "line": 582,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_deprecations.py:107-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_deprecations.py",
+      "line": 107,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_deprecations.py:251-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_deprecations.py",
+      "line": 251,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_formatting.py:725-SIM905",
+      "tool": "ruff",
+      "rule_id": "SIM905",
+      "severity": "high",
+      "file": "tests/test_formatting.py",
+      "line": 725,
+      "message": "Consider using a list literal instead of `str.split`",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_options.py:1558-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_options.py",
+      "line": 1558,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_termui.py:615-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_termui.py",
+      "line": 615,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_termui.py:1126-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_termui.py",
+      "line": 1126,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_termui.py:1306-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_termui.py",
+      "line": 1306,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_types/test_Path.py:79-SIM115",
+      "tool": "ruff",
+      "rule_id": "SIM115",
+      "severity": "high",
+      "file": "tests/test_types/test_Path.py",
+      "line": 79,
+      "message": "Use a context manager for opening files",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_types/test_Path.py:125-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_types/test_Path.py",
+      "line": 125,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_types/test_Path.py:132-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_types/test_Path.py",
+      "line": 132,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_types/test_Path.py:139-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_types/test_Path.py",
+      "line": 139,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_types/test_Path.py:150-SIM115",
+      "tool": "ruff",
+      "rule_id": "SIM115",
+      "severity": "high",
+      "file": "tests/test_types/test_Path.py",
+      "line": 150,
+      "message": "Use a context manager for opening files",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_types/test_Path.py:162-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_types/test_Path.py",
+      "line": 162,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_utils/test_LazyFile.py:8-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_utils/test_LazyFile.py",
+      "line": 8,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-tests/test_utils/test_echo_via_pager.py:174-SIM117",
+      "tool": "ruff",
+      "rule_id": "SIM117",
+      "severity": "high",
+      "file": "tests/test_utils/test_echo_via_pager.py",
+      "line": 174,
+      "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "id": "ruff-examples/imagepipe/imagepipe.py:97-BLE001",
+      "tool": "ruff",
+      "rule_id": "BLE001",
+      "severity": "medium",
+      "file": "examples/imagepipe/imagepipe.py",
+      "line": 97,
+      "message": "Do not catch blind exception: `Exception`",
+      "explanation": "",
+      "suggested_fix": ""
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "files_scanned": 156,
+    "files_summarized": 0,
+    "duration_seconds": 6.724
+  }
+}
